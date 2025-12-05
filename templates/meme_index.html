@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meme Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content="30;url=http://127.0.0.1:5001/" />
+
+    <style>
+        body {
+            background-color: #000000;
+            background-repeat: no-repeat;
+            background-position: top left;
+            margin: 0;
+            padding: 20px;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+        }
+
+        p {
+            text-align: center;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #cccccc;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 80%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>A website to gather some memes!</h1>
+
+    <p>Here is your meme! This will refresh in 30 seconds!</p>
+
+    <!-- Image placeholder -->
+    <p>
+        <img src="{{ meme_pic }}" alt="meme">
+    </p>
+
+    <!-- Subreddit placeholder -->
+    <p>Current subreddit: {{ subreddit }}</p>
+
+</body>
+</html>
